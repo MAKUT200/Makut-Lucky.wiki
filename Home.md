@@ -6,6 +6,133 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" href="images/favicon.ico">
     <link rel="" href="/css/master.css">
+    <style media="screen">
+    .top-container{
+      background-color: #E4F9F5;
+      margin-left: 0;
+      margin-right: 0;
+      margin-top: 0;
+      height: 500px;
+      width: 100%;
+      padding-top: 100px;
+    }
+    .middle-container{
+    
+    }
+    .bottom-container{
+    
+    }
+    .pro{
+      text-decoration: underline;
+    }
+    .cloud2{
+      position: absolute;
+      left:350px;
+      display: inline-block;
+    }
+    .cloud{
+      position: absolute;
+      right:350px;
+      top: 100px;
+      display: inline-block;
+    }
+    .makut{
+      height:100px;
+    }
+    .web{
+      height: 25%;
+      width: 25%;
+      float: right;
+      margin-left: : 30px;
+    }
+    .comp{
+      height: 25%;
+      width: 25%;
+      float: left;
+      margin-right: 30px;
+    }
+    .mount{
+      margin-bottom: 130px;
+    position: relative;
+      bottom: 70px;
+      text-align: center;
+    }
+    .skill-row{
+      width:50%;
+      margin: auto;
+      margin-top: 100px;
+      text-align: left;
+      margin-bottom: 100px;
+      letter-spacing: 2;
+      background-color: lightcyan;
+    }
+    .bottom-container{
+      background-color: #66BFBF;
+    }
+    .middle-container{
+      background-color: lightcyan;
+    }
+    h1{
+      margin-top: ;
+      font-size: 30px;
+      font-family: "Sacramento", cursive;
+      color: #66BFBF;
+    }
+    h2{
+      font-size: 2.5rem;
+      font-family: "Montserrat", sans-serif;
+      color: #66BFBF;
+    }
+    h3{
+      color: #11999E;
+      font-family: "Montserrat", sans-serif;
+    }
+    h5{
+      color: #EAF6F6;
+    }
+    p{
+        font-family: "Montserrat", sans-serif;
+        color: #40514E;
+    }
+    hr{
+      background-color: grey;
+      border-style: none;
+      border-top-style: dotted;
+      height: 2px;
+      width: 10%;
+    }
+    body{
+      margin: 0;
+      text-align: center;
+      font-size: 100%;
+    }
+    .btn {
+      background: #11cdd4;
+      background-image: -webkit-linear-gradient(top, #11cdd4, #11999e);
+      background-image: -moz-linear-gradient(top, #11cdd4, #11999e);
+      background-image: -ms-linear-gradient(top, #11cdd4, #11999e);
+      background-image: -o-linear-gradient(top, #11cdd4, #11999e);
+      background-image: linear-gradient(to bottom, #11cdd4, #11999e);
+      -webkit-border-radius: 8;
+      -moz-border-radius: 8;
+      border-radius: 8px;
+      font-family: Arial;
+      color: #ffffff;
+      font-size: 20px;
+      padding: 10px 20px 10px 20px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #30e3cb;
+      background-image: -webkit-linear-gradient(top, #30e3cb, #2bc4ad);
+      background-image: -moz-linear-gradient(top, #30e3cb, #2bc4ad);
+      background-image: -ms-linear-gradient(top, #30e3cb, #2bc4ad);
+      background-image: -o-linear-gradient(top, #30e3cb, #2bc4ad);
+      background-image: linear-gradient(to bottom, #30e3cb, #2bc4ad);
+      text-decoration: none;
+    }
+
+    </style>
   </head>
   <body>
     <div class="top-container">
@@ -65,4 +192,3 @@
 
   </body>
 </html>
-
